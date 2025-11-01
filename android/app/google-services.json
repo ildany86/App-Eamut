@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "91514918945",
+    "project_id": "eamut-escuela-de-musica",
+    "storage_bucket": "eamut-escuela-de-musica.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:91514918945:android:f34c9395420be02c45ab60",
+        "android_client_info": {
+          "package_name": "com.eamut.escuelademusica"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyARfVWP-50qoKXLxe2KTIpnjeFD6oLboxg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:91514918945:android:e5288ffcfe5923bf45ab60",
+        "android_client_info": {
+          "package_name": "com.example.app_eamut"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyARfVWP-50qoKXLxe2KTIpnjeFD6oLboxg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
